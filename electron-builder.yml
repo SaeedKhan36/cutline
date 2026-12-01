@@ -1,0 +1,60 @@
+appId: app.cutline.desktop
+productName: Cutline
+copyright: Copyright © 2026 Cutline
+directories:
+  buildResources: assets
+  output: release
+files:
+  - build/**/*
+  - package.json
+asar: true
+npmRebuild: false
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+  grantFileProtocolExtraPrivileges: false
+  resetAdHocDarwinSignature: true
+beforePack: scripts/check-package-inputs.cjs
+extraResources:
+  - from: THIRD-PARTY.md
+    to: THIRD-PARTY.md
+  - from: node_modules/react/LICENSE
+    to: licenses/React.txt
+  - from: node_modules/react-dom/LICENSE
+    to: licenses/React-DOM.txt
+  - from: node_modules/lucide-react/LICENSE
+    to: licenses/Lucide.txt
+  - from: node_modules/@fontsource-variable/inter/LICENSE
+    to: licenses/Inter.txt
+  - from: node_modules/@fontsource/ibm-plex-mono/LICENSE
+    to: licenses/IBM-Plex-Mono.txt
+mac:
+  icon: assets/icon.icns
+  category: public.app-category.video
+  minimumSystemVersion: "13.0"
+  extraResources:
+    - from: media-bin/darwin-${arch}
+      to: media
+  target: dmg
+  artifactName: Cutline-${version}-mac-${arch}.${ext}
+dmg:
+  sign: false
+win:
+  icon: assets/icon.ico
+  target: nsis
+  artifactName: Cutline-${version}-windows-x64-setup.${ext}
+  extraResources:
+    - from: media-bin/win32-${arch}
+      to: media
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: false
+  packElevateHelper: false
+toolsets:
+  nsis: 1.2.1

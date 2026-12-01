@@ -1,0 +1,7 @@
+node_modules/
+build/
+release/
+.toolchain/
+media-bin/
+*.log
+.DS_Store
