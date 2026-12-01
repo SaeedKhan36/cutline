@@ -15,7 +15,7 @@ electronFuses:
   enableNodeCliInspectArguments: false
   enableEmbeddedAsarIntegrityValidation: true
   onlyLoadAppFromAsar: true
-  grantFileProtocolExtraPrivileges: false
+  grantFileProtocolExtraPrivileges: true
   resetAdHocDarwinSignature: true
 beforePack: scripts/check-package-inputs.cjs
 extraResources:

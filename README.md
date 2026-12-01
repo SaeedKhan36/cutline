@@ -6,9 +6,9 @@ Cutline is an offline desktop editor with two operations. **Cut** keeps a select
 
 | Platform | Installer |
 |---|---|
-| **Windows** (64-bit) | [Cutline-1.0.0-windows-x64-setup.exe](https://github.com/SaeedKhan36/cutline/releases/latest/download/Cutline-1.0.0-windows-x64-setup.exe) |
-| **Mac** (Apple Silicon: M1/M2/M3/M4) | [Cutline-1.0.0-mac-arm64.dmg](https://github.com/SaeedKhan36/cutline/releases/latest/download/Cutline-1.0.0-mac-arm64.dmg) |
-| **Mac** (Intel) | [Cutline-1.0.0-mac-x64.dmg](https://github.com/SaeedKhan36/cutline/releases/latest/download/Cutline-1.0.0-mac-x64.dmg) |
+| **Windows** (64-bit) | [Cutline-1.0.1-windows-x64-setup.exe](https://github.com/SaeedKhan36/cutline/releases/latest/download/Cutline-1.0.1-windows-x64-setup.exe) |
+| **Mac** (Apple Silicon: M1/M2/M3/M4) | [Cutline-1.0.1-mac-arm64.dmg](https://github.com/SaeedKhan36/cutline/releases/latest/download/Cutline-1.0.1-mac-arm64.dmg) |
+| **Mac** (Intel) | [Cutline-1.0.1-mac-x64.dmg](https://github.com/SaeedKhan36/cutline/releases/latest/download/Cutline-1.0.1-mac-x64.dmg) |
 
 All versions are on the [Releases page](https://github.com/SaeedKhan36/cutline/releases).
 

@@ -1,6 +1,6 @@
 {
   "name": "cutline-desktop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A desktop editor for cutting and merging videos",
   "author": "Cutline",
